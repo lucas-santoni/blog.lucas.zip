@@ -9,9 +9,10 @@ description: "8 œuvres de Héctor Acevedo. Real Jardín Botánico, Madrid."
 artist: "Héctor Acevedo"
 venue: "Real Jardín Botánico, Madrid"
 link: "https://rjb.csic.es/evento/exposicion-el-ultimo-refugio/"
-# Photos prises sur place, laissées telles quelles : ni recadrées ni redressées,
-# le mur et l'angle de prise de vue font partie de l'image. Les cartels de
-# l'exposition ne donnent pas de date, d'où l'absence de `year`.
+# Photos prises sur place et non redressées : le mur et l'angle de prise de vue
+# font partie de l'image. Quatre sont légèrement recadrées, juste assez pour
+# sortir les cartels du champ, en gardant le format 3:4 d'origine. Les cartels
+# ne donnent pas de date, d'où l'absence de `year`.
 #
 # La première œuvre sert d'image de partage : c'est la seule en format paysage.
 works:
