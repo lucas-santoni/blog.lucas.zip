@@ -61,8 +61,10 @@ const tiles = groups.flatMap((group) => group.items.map((item) => item.tile))
 
 /* Every tile gets two renditions: one for the mosaic, emitted by <Image> with
    a srcset, and this full-size one behind the tile's href. The href is what
-   the lightbox loads, and also what a click does with no JavaScript at all. */
-const MAX_FULL = 2400
+   the lightbox loads, and also what a click does with no JavaScript at all.
+   Capped at the width of a 4K screen: a landscape photograph filling one is
+   drawn about 2700px wide, so anything lower would upscale it. */
+const MAX_FULL = 3840
 const stage = await Promise.all(
   tiles.map((tile) =>
     getImage({
